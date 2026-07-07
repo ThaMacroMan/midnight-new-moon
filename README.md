@@ -13,7 +13,7 @@ use of `disclose()`.
 person or project without revealing who vouched. Each member holds a local secret key
 (private witness, never leaving their machine); vouching publishes only a hash commitment
 derived from that key plus a round counter, so endorsements are unlinkable across rounds.
-The public ledger shows *what* has been vouched for and *how many* endorsements it has —
+The public ledger shows _what_ has been vouched for and _how many_ endorsements it has —
 verifiable by anyone — while zero-knowledge proofs guarantee each vouch came from a real,
 distinct member who hasn't double-vouched. `disclose()` is used exactly twice: once to
 publish the endorsement subject, and once to publish the commitment — the identity itself
@@ -33,8 +33,8 @@ Midnight contracts execute across three contexts: the **public on-chain ledger**
   export ledger round: Counter;
   ```
 
-- **Private witness** — a `witness` is a function *signature* declared in Compact but
-  *implemented* in the DApp's local TypeScript. It runs on the user's machine and feeds
+- **Private witness** — a `witness` is a function _signature_ declared in Compact but
+  _implemented_ in the DApp's local TypeScript. It runs on the user's machine and feeds
   private data (e.g. a secret key) into the ZK proof without ever putting it on-chain:
 
   ```compact
@@ -88,10 +88,18 @@ compact compile contracts/<name>.compact contracts/managed/<name>
 
 ```
 New Moon/
-├── contracts/               # Compact contracts (+ managed/ build output, gitignored)
+├── submissions/             # One folder per Moonshots level (+ idea submission)
+│   ├── level-1-new-moon/    # ← active
+│   ├── level-2-waxing-crescent/
+│   ├── level-3-first-quarter/
+│   ├── idea-submission/     # proposal before Level 4
+│   ├── level-4-waxing-gibbous/  # locked
+│   ├── level-5-full-moon/       # locked
+│   └── level-6-supermoon/       # locked
+├── contracts/               # Level 1 contract (may move into submissions/level-1-new-moon/)
 ├── docs/
 │   └── midnight-reference/  # Local index of official Midnight docs (see INDEX.md)
-├── .cursor/skills/          # Agent skills: midnight-compact, midnight-toolchain, midnight-deploy
+├── .agents/skills/          # Agent skills: midnight-compact, midnight-toolchain, midnight-deploy
 ├── README.md
 └── SETUP.md
 ```
