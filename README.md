@@ -67,7 +67,7 @@ revealing it — a signature-like effect built from hashing alone.
 
 ## Setup
 
-See [SETUP.md](SETUP.md) for exact macOS install commands. Short version:
+See [JOSHSSETUP.md](JOSHSSETUP.md) for exact macOS install commands. Short version:
 
 ```bash
 # 1. Compact toolchain
@@ -101,7 +101,7 @@ New Moon/
 │   └── midnight-reference/  # Local index of official Midnight docs (see INDEX.md)
 ├── .agents/skills/          # Agent skills: midnight-compact, midnight-toolchain, midnight-deploy
 ├── README.md
-└── SETUP.md
+└── JOSHSSETUP.md
 ```
 
 ## Level 1 "New Moon" submission checklist

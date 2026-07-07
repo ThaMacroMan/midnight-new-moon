@@ -1,0 +1,30 @@
+---
+description: Design all frontend UI using the Apple UI skills system
+globs: "**/*.{tsx,jsx,vue,css,scss,html}"
+alwaysApply: false
+---
+
+# Apple UI for Frontend
+
+When designing, building, or reviewing any frontend UI in this repo, **read and follow**
+`.agents/skills/apple-ui-skills/SKILL.md` before writing styles or components.
+
+## Required workflow
+
+1. Open the skill and apply its tokens, typography, spacing, borders, layout, and interaction rules.
+2. Use semantic tokens (`surface-base`, `accent`, `text-primary`, etc.) — not ad-hoc hex values.
+3. Use **Inter** as the sole font family; respect the defined text styles and 4px spacing grid.
+4. Follow interaction rules: focus rings, hover states, `AlertDialog` for destructive actions, inline errors, `aria-label` on icon-only buttons.
+5. Do not add animation unless the user explicitly requests it.
+
+## Stack defaults
+
+- Page background: `#FFFFFF` (`surface-base`)
+- Primary actions / focus: `#155BD0` (`accent`)
+- Full viewport height: `h-dvh`, never `h-screen`
+- Respect `safe-area-inset` on fixed elements
+- Minimum text contrast: 4.5:1
+
+## Teaching mode
+
+When the teach-dont-automate rule applies, explain UI choices using the skill's tokens and let the learner implement — do not silently build full pages unless asked.
