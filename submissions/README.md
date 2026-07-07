@@ -1,7 +1,8 @@
 # Midnight Monthly Moonshots — Submissions
 
-One folder per certificate level (plus Idea Submission). Work for the active level goes
-in its folder; shared docs and skills live at the repo root.
+One folder per certificate level (plus Idea Submission). Each level has separate `josh/` and
+`nolan/` workspaces — Josh works in `josh/`, Nolan works in `nolan/`. Shared docs and skills
+live at the repo root.
 
 | Level                        | Folder                                              | Status                       |
 | ---------------------------- | --------------------------------------------------- | ---------------------------- |

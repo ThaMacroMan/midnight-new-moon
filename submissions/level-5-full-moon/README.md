@@ -6,4 +6,5 @@ Requirements and submission checklist will be published when this level unlocks.
 
 ## This folder
 
-Level 5 contract work, tests, and submission artifacts go here.
+- `josh/` — Josh's Level 5 work
+- `nolan/` — Nolan's Level 5 work

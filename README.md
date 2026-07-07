@@ -89,14 +89,14 @@ compact compile contracts/<name>.compact contracts/managed/<name>
 ```
 New Moon/
 ├── submissions/             # One folder per Moonshots level (+ idea submission)
-│   ├── level-1-new-moon/    # ← active
+│   ├── level-1-new-moon/    # ← active (each level has josh/ and nolan/)
 │   ├── level-2-waxing-crescent/
 │   ├── level-3-first-quarter/
-│   ├── idea-submission/     # proposal before Level 4
+│   ├── idea-submission/
 │   ├── level-4-waxing-gibbous/  # locked
 │   ├── level-5-full-moon/       # locked
 │   └── level-6-supermoon/       # locked
-├── contracts/               # Level 1 contract (may move into submissions/level-1-new-moon/)
+├── contracts/               # Legacy Level 1 location — prefer submissions/level-1-new-moon/josh/
 ├── docs/
 │   └── midnight-reference/  # Local index of official Midnight docs (see INDEX.md)
 ├── .agents/skills/          # Agent skills: midnight-compact, midnight-toolchain, midnight-deploy

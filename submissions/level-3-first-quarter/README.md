@@ -54,5 +54,5 @@ contract, understanding of circuits, wallet connection, and private state.
 
 ## This folder
 
-Put the production-grade dApp, tests, CI workflow, demo assets, and submission artifacts
-here.
+- `josh/` — Josh's production-grade dApp, tests, CI workflow, demo assets, and submission artifacts
+- `nolan/` — Nolan's production-grade dApp, tests, CI workflow, demo assets, and submission artifacts

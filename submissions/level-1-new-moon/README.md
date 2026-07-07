@@ -46,4 +46,7 @@ real, shipped things.
 
 ## This folder
 
-Put Level 1 contract source, tests, screenshots, and submission artifacts here.
+Each person works in their own subfolder:
+
+- `josh/` — Josh's contract source, tests, screenshots, and submission artifacts
+- `nolan/` — Nolan's contract source, tests, screenshots, and submission artifacts

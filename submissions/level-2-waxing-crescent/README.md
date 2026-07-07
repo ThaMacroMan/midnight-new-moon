@@ -42,4 +42,5 @@ deployed Compact contract and readiness to learn the Midnight.js SDK and DApp co
 
 ## This folder
 
-Put the frontend dApp, wallet integration, demo assets, and submission artifacts here.
+- `josh/` — Josh's frontend dApp, wallet integration, demo assets, and submission artifacts
+- `nolan/` — Nolan's frontend dApp, wallet integration, demo assets, and submission artifacts

@@ -1,5 +1,7 @@
 # contracts/
 
+> **Note:** Prefer `submissions/level-1-new-moon/josh/` for new Level 1 work. This folder is a legacy scaffold location.
+
 The Level 1 Compact contract goes here (e.g. `new-moon.compact`).
 
 - Follow the `midnight-compact` skill (`.agents/skills/midnight-compact/SKILL.md`) — verify

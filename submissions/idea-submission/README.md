@@ -28,4 +28,5 @@ A brief overview covering:
 
 ## This folder
 
-Draft your idea proposal here (e.g. `proposal.md`) before submitting on the platform.
+- `josh/` — Josh's idea proposal draft (e.g. `proposal.md`)
+- `nolan/` — Nolan's idea proposal draft (e.g. `proposal.md`)
