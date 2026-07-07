@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Compact build output — fully reproducible via `compact compile`
+# (contains large binary proving/verifying keys and zkir circuit files)
+**/managed/
+
+# Secrets — wallet seeds/mnemonics must never be committed
+.env
+.env.*
+!.env.*.example
+*.seed
+*.mnemonic
+
+# Deployment state written by create-mn-app (contains wallet/network state)
+.midnight-state.json
+
+# Private state stores (levelPrivateStateProvider LevelDB directories)
+*-private-state/
+
+# Test & build artifacts
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# OS / editor
+.DS_Store
+.idea/
+*.swp
